@@ -62,12 +62,12 @@ body {
     background: var(--bg-darker);
 }
 ::-webkit-scrollbar-thumb {
-    background: var(--color-violet);
-    border-radius: 5px;
+    background: var(--color-pink);
+    border-radius: 0px;
     border: 2px solid var(--bg-darker);
 }
 ::-webkit-scrollbar-thumb:hover {
-    background: var(--color-pink);
+    background: var(--color-coral);
 }
 
 /* --- Typography --- */
@@ -87,10 +87,7 @@ p {
 
 /* --- Reusable Components & Helpers --- */
 .gradient-text {
-    background: var(--gradient-primary);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    color: var(--color-pink);
     display: inline-block;
 }
 
@@ -98,7 +95,7 @@ p {
     background: var(--color-coral);
     color: #020710;
     padding: 0.5rem 1rem;
-    border-radius: 4px;
+    border-radius: 0px;
     font-size: 0.8rem;
     font-weight: 800;
     letter-spacing: 0.08em;
@@ -114,7 +111,7 @@ p {
     justify-content: center;
     gap: 0.75rem;
     padding: 0.85rem 2rem;
-    border-radius: 4px;
+    border-radius: 0px;
     font-family: var(--font-body);
     font-weight: 800;
     font-size: 0.95rem;
@@ -158,7 +155,7 @@ p {
 .glass-panel {
     background: #0d1b2e;
     border: 2px solid #203653;
-    border-radius: 4px;
+    border-radius: 0px;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
     transition: var(--transition-smooth);
@@ -166,7 +163,7 @@ p {
 
 .glass-panel:hover {
     border-color: var(--color-coral);
-    box-shadow: 6px 6px 0px rgba(0, 0, 0, 0.3);
+    box-shadow: 6px 6px 0px rgba(0, 0, 0, 0.4);
 }
 
 /* --- Section Formatting --- */
@@ -193,28 +190,7 @@ section {
 
 /* --- Background Mesh Lights --- */
 .glow-bg {
-    position: absolute;
-    width: 60vw;
-    height: 60vw;
-    max-width: 600px;
-    max-height: 600px;
-    border-radius: 50%;
-    filter: blur(140px);
-    opacity: 0.15;
-    z-index: -1;
-    pointer-events: none;
-}
-
-.glow-1 {
-    top: -5%;
-    left: -10%;
-    background: radial-gradient(circle, var(--color-pink) 0%, var(--color-violet) 80%);
-}
-
-.glow-2 {
-    bottom: 20%;
-    right: -10%;
-    background: radial-gradient(circle, var(--color-violet) 0%, var(--color-coral) 80%);
+    display: none;
 }
 
 /* --- Navigation Header --- */
@@ -361,7 +337,7 @@ section {
 .hero-image-container {
     width: 320px;
     height: 320px;
-    border-radius: 4px;
+    border-radius: 0px;
     overflow: hidden;
     position: relative;
     background: var(--bg-card);
@@ -380,7 +356,7 @@ section {
     position: absolute;
     width: 330px;
     height: 330px;
-    border-radius: 4px;
+    border-radius: 0px;
     background: var(--color-pink);
     filter: none;
     z-index: -1;
@@ -394,14 +370,11 @@ section {
     display: flex;
     align-items: center;
     gap: 1rem;
-    background: rgba(13, 7, 20, 0.85);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: #0d1b2e;
+    border: 2px solid #203653;
     padding: 0.75rem 1.25rem;
-    border-radius: 16px;
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
-    animation: float-animate 4s ease-in-out infinite alternate;
+    border-radius: 0px;
+    box-shadow: 6px 6px 0px rgba(0, 0, 0, 0.4);
 }
 
 .stat-1 {
@@ -1076,4 +1049,66 @@ section {
         gap: 1.5rem;
         text-align: center;
     }
+}
+
+/* --- High Contrast Layouts (Red Bull style) --- */
+.section-light {
+    background-color: #f1f5f9;
+    color: #0c1524;
+}
+
+.section-light .section-title {
+    color: #0c1524;
+}
+
+.section-light .section-description {
+    color: #475569;
+}
+
+.section-light p {
+    color: #334155;
+}
+
+.section-light .glass-panel {
+    background: #ffffff;
+    border: 2px solid #cbd5e1;
+    box-shadow: 6px 6px 0px #cbd5e1;
+}
+
+.section-light .glass-panel:hover {
+    border-color: var(--color-pink);
+    box-shadow: 6px 6px 0px rgba(235, 0, 40, 0.2);
+}
+
+.section-light .glass-panel h3, .section-light .glass-panel h4 {
+    color: #0c1524;
+}
+
+.section-light .skill-badge {
+    background: #f8fafc;
+    border: 2px solid #cbd5e1;
+    color: #0c1524;
+}
+
+.section-light .skill-badge:hover {
+    background: var(--color-pink);
+    color: #ffffff;
+    border-color: transparent;
+}
+
+.section-light .metric-tag {
+    background: #f8fafc;
+    border: 2px solid #cbd5e1;
+    color: #0c1524;
+}
+
+.section-light .timeline-content {
+    background: #ffffff;
+    border: 2px solid #cbd5e1;
+    box-shadow: 6px 6px 0px #cbd5e1;
+}
+
+.section-dark {
+    background-color: #060d19;
+    color: #ffffff;
 }
