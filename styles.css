@@ -74,8 +74,10 @@ body {
 h1, h2, h3, h4 {
     font-family: var(--font-heading);
     font-weight: 800;
-    letter-spacing: -0.02em;
-    line-height: 1.2;
+    letter-spacing: -0.01em;
+    line-height: 1.15;
+    text-transform: uppercase;
+    font-style: italic;
 }
 
 p {
@@ -93,14 +95,13 @@ p {
 }
 
 .badge {
-    background: rgba(255, 0, 122, 0.1);
-    border: 1px solid rgba(255, 0, 122, 0.3);
-    color: var(--color-pink);
+    background: var(--color-coral);
+    color: #020710;
     padding: 0.5rem 1rem;
-    border-radius: 100px;
+    border-radius: 4px;
     font-size: 0.8rem;
-    font-weight: 600;
-    letter-spacing: 0.05em;
+    font-weight: 800;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     display: inline-flex;
     align-items: center;
@@ -113,39 +114,40 @@ p {
     justify-content: center;
     gap: 0.75rem;
     padding: 0.85rem 2rem;
-    border-radius: 50px;
+    border-radius: 4px;
     font-family: var(--font-body);
-    font-weight: 600;
+    font-weight: 800;
     font-size: 0.95rem;
     text-decoration: none;
     cursor: pointer;
-    transition: var(--transition-bounce);
+    transition: var(--transition-smooth);
     position: relative;
     overflow: hidden;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
 }
 
 .btn-primary {
-    background: var(--gradient-primary);
+    background: var(--color-pink);
     color: #fff;
     border: none;
-    box-shadow: 0 10px 25px rgba(255, 0, 122, 0.3);
+    box-shadow: none;
 }
 
 .btn-primary:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 15px 30px rgba(255, 0, 122, 0.45);
+    background: #c20021;
+    transform: scale(1.03);
 }
 
 .btn-secondary {
-    background: transparent;
-    color: var(--text-primary);
-    border: 2px solid rgba(255, 255, 255, 0.15);
+    background: var(--color-coral);
+    color: #060d19;
+    border: none;
 }
 
 .btn-secondary:hover {
-    border-color: var(--color-pink);
-    transform: translateY(-4px);
-    background: rgba(255, 0, 122, 0.05);
+    background: #e0b400;
+    transform: scale(1.03);
 }
 
 .btn-block {
@@ -154,17 +156,17 @@ p {
 }
 
 .glass-panel {
-    background: var(--bg-card);
-    border: 1px solid var(--border-card);
-    border-radius: 20px;
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
+    background: #0d1b2e;
+    border: 2px solid #203653;
+    border-radius: 4px;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
     transition: var(--transition-smooth);
 }
 
 .glass-panel:hover {
-    border-color: var(--border-card-hover);
-    box-shadow: 0 15px 35px rgba(255, 204, 0, 0.12);
+    border-color: var(--color-coral);
+    box-shadow: 6px 6px 0px rgba(0, 0, 0, 0.3);
 }
 
 /* --- Section Formatting --- */
@@ -229,10 +231,10 @@ section {
 
 .navbar.scrolled {
     padding: 1rem 0;
-    background: rgba(9, 5, 13, 0.85);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    background: #040912;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    border-bottom: 2px solid var(--color-coral);
 }
 
 .nav-container {
@@ -288,17 +290,17 @@ section {
 }
 
 .nav-btn {
-    border: 1px solid var(--color-pink);
+    border: 2px solid var(--color-pink);
     color: var(--color-pink);
     padding: 0.5rem 1.25rem;
-    border-radius: 50px;
+    border-radius: 4px;
 }
 
 .nav-btn:hover {
-    background: var(--gradient-primary);
+    background: var(--color-pink);
     color: #fff;
     border-color: transparent;
-    transform: translateY(-2px);
+    transform: scale(1.03);
 }
 
 .nav-btn::after {
@@ -359,12 +361,13 @@ section {
 .hero-image-container {
     width: 320px;
     height: 320px;
-    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+    border-radius: 4px;
     overflow: hidden;
     position: relative;
     background: var(--bg-card);
-    border: 2px solid rgba(255, 255, 255, 0.1);
-    animation: blob-animate 8s ease-in-out infinite alternate;
+    border: 4px solid var(--color-coral);
+    transform: rotate(-3deg);
+    box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.3);
 }
 
 .hero-profile-image {
@@ -375,14 +378,14 @@ section {
 
 .image-border-glow {
     position: absolute;
-    width: 340px;
-    height: 340px;
-    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
-    background: var(--gradient-primary);
-    filter: blur(10px);
+    width: 330px;
+    height: 330px;
+    border-radius: 4px;
+    background: var(--color-pink);
+    filter: none;
     z-index: -1;
-    opacity: 0.6;
-    animation: blob-animate 8s ease-in-out infinite alternate;
+    opacity: 0.85;
+    transform: rotate(3deg);
 }
 
 /* Floating Stats */
@@ -597,24 +600,25 @@ section {
 }
 
 .filter-btn {
-    background: rgba(255, 255, 255, 0.04);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(15, 28, 48, 0.6);
+    border: 2px solid #233550;
     color: var(--text-secondary);
     padding: 0.65rem 1.5rem;
-    border-radius: 50px;
+    border-radius: 4px;
     cursor: pointer;
     font-family: var(--font-body);
-    font-weight: 600;
+    font-weight: 800;
     font-size: 0.9rem;
     transition: var(--transition-smooth);
+    text-transform: uppercase;
 }
 
 .filter-btn:hover, .filter-btn.active {
-    background: var(--gradient-primary);
-    color: #fff;
-    border-color: transparent;
-    transform: translateY(-2px);
-    box-shadow: 0 5px 15px rgba(255, 0, 122, 0.2);
+    background: var(--color-coral);
+    color: #020710;
+    border-color: var(--color-coral);
+    transform: scale(1.03);
+    box-shadow: none;
 }
 
 .projects-grid {
@@ -797,9 +801,9 @@ section {
 .contact-icon {
     width: 50px;
     height: 50px;
-    border-radius: 12px;
-    background: var(--bg-card);
-    border: 1px solid var(--border-card);
+    border-radius: 4px;
+    background: #0d1b2e;
+    border: 2px solid #203653;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -851,9 +855,9 @@ section {
 }
 
 .form-group input, .form-group textarea {
-    background: rgba(255, 255, 255, 0.03);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 10px;
+    background: #0d1b2e;
+    border: 2px solid #203653;
+    border-radius: 4px;
     padding: 0.85rem 1.25rem;
     color: #fff;
     font-family: var(--font-body);
@@ -863,9 +867,9 @@ section {
 
 .form-group input:focus, .form-group textarea:focus {
     outline: none;
-    border-color: var(--color-pink);
-    background: rgba(255, 255, 255, 0.06);
-    box-shadow: 0 0 15px rgba(255, 0, 122, 0.1);
+    border-color: var(--color-coral);
+    background: #112239;
+    box-shadow: none;
 }
 
 .form-group.invalid input, .form-group.invalid textarea {
